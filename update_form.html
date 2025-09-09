@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Person Info (Vulnerable)</title>
+</head>
+<body>
+    <h2>Update Person Information (By personID)</h2>
+    <form method="POST" action="update_people.php">
+        <label>Person ID (Required):</label><br>
+        <input type="number" name="personID" required><br><br>
+
+        <label>First Name:</label><br>
+        <input type="text" name="firstname"><br><br>
+
+        <label>Last Name:</label><br>
+        <input type="text" name="lastname"><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age"><br><br>
+
+        <label>Gender:</label><br>
+        <select name="gender">
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select><br><br>
+
+        <label>Address Line 1:</label><br>
+        <input type="text" name="addressline1"><br><br>
+
+        <label>Address Line 2:</label><br>
+        <input type="text" name="addressline2"><br><br>
+
+        <label>City:</label><br>
+        <input type="text" name="city"><br><br>
+
+        <label>State:</label><br>
+        <input type="text" name="state"><br><br>
+
+        <label>Zipcode:</label><br>
+        <input type="text" name="zipcode"><br><br>
+
+        <input type="submit" value="Update">
+    </form>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insert New Person</title>
+</head>
+<body>
+    <h2>Add a New Person</h2>
+
+    <form action="insert_people.php" method="GET">
+        <label>Last Name:</label><br>
+        <input type="text" name="lastname" required><br><br>
+
+        <label>First Name:</label><br>
+        <input type="text" name="firstname" required><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" min="0" max="100" required><br><br>
+
+        <label>Gender:</label><br>
+        <select name="gender" required>
+            <option value="">--Select--</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select><br><br>
+
+        <label>Address Line 1:</label><br>
+        <input type="text" name="addressline1" required><br><br>
+
+        <label>Address Line 2:</label><br>
+        <input type="text" name="addressline2"><br><br>
+
+        <label>City:</label><br>
+        <input type="text" name="city" required><br><br>
+
+        <label>State:</label><br>
+        <input type="text" name="state"><br><br>
+
+        <label>Zip Code:</label><br>
+        <input type="text" name="zipcode" required><br><br>
+
+        <input type="submit" value="Insert Person">
+    </form>
+</body>
+</html>
